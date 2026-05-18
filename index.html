@@ -308,7 +308,7 @@
           <label>Accession Number <span class="req">*</span></label>
           <div class="acc-wrap">
             <span class="acc-icon">#</span>
-            <input type="text" id="accessionNumber" placeholder="Auto-generated as N-000001" readonly/>
+            <input type="text" id="accessionNumber" placeholder="Auto-generated as N-000001" />
           </div>
         </div>
         <div class="form-group">
@@ -437,7 +437,6 @@ function updateAccessionNumber() {
     ? Math.max(...records.map(r => parseInt(r.accessionNumber.replace(/\D/g,'')) || 0)) + 1
     : 1;
   document.getElementById('accessionNumber').value = 'N-' + String(next).padStart(6,'0');
-  document.getElementById('accessionNumber').readOnly = true;
 }
 
 function switchTab(tab) {
